@@ -108,13 +108,3 @@ bash ../scripts/train_skeleton_1.sh
 ```
 
 #### debug
-
-有时候会出现比较奇怪的问题
-```bash
-export JITTOR_HOME=/pfs/rl-train/zixuan.wang
-```
-
-我需要比较一下
-train/vroid/315.npz 和 train/vroid/1315.npz 数据内容有什么区别
-先写一个脚本验证一下
-
