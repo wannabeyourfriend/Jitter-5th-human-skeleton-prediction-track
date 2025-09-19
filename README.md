@@ -1,4 +1,4 @@
-## Computer Graphics Course Projects
+## Jittor-5th B榜开源
 
 > This project presents a competitive pipeline for high-fidelity 3D human reconstruction which is is the implemantion of 6-th Jittor Artificial Intelligence Competition. The backbone of our feature extraction is the powerful **PTCNN**, which excels at capturing global geometric context from sparse point data.
 
@@ -108,3 +108,4 @@ bash ../scripts/train_skeleton_1.sh
 ```
 
 #### debug
+
